@@ -4,6 +4,8 @@ Batch-convert a folder of PDF invoices into **one audit-ready Excel workbook** -
 (one row per document) plus a line-item sheet (one row per product, tagged with source file and page) -
 and prove the numbers are right against a known-good CSV.
 
+![120 invoices parsed, 100% field accuracy](https://raw.githubusercontent.com/kkkkkk-kkkkkkk/invoice-extractor/main/assets/card_invoice.png)
+
 ## What it produced on a 120-document run
 
 | Metric | Result |
