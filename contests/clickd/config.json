@@ -1,0 +1,113 @@
+[
+ {
+  "slug": "clickd",
+  "name": "ClickD",
+  "tag": "Rides · Food · Deliveries · Local services",
+  "c1": [
+   255,
+   122,
+   0
+  ],
+  "c2": [
+   206,
+   32,
+   44
+  ],
+  "accent": [
+   255,
+   214,
+   102
+  ],
+  "beats": [
+   [
+    2.3,
+    5.6,
+    "Need a ride, food,\ndeliveries or\nlocal services?"
+   ],
+   [
+    6.0,
+    9.6,
+    "ClickD brings it all\ntogether in one app!"
+   ],
+   [
+    10.4,
+    15.4,
+    "Open the App Store or Google Play Store, search for ClickD and download the app to get started."
+   ]
+  ]
+ },
+ {
+  "slug": "clickd_go",
+  "name": "ClickD Go",
+  "tag": "For drivers & service providers",
+  "c1": [
+   0,
+   170,
+   152
+  ],
+  "c2": [
+   0,
+   74,
+   112
+  ],
+  "accent": [
+   122,
+   255,
+   214
+  ],
+  "beats": [
+   [
+    2.3,
+    5.6,
+    "Be your own boss and\nearn money on your\nown schedule"
+   ],
+   [
+    6.0,
+    9.6,
+    "Rides, deliveries or\nother services"
+   ],
+   [
+    10.4,
+    15.4,
+    "Open the App Store or Google Play Store, search for ClickD Go and download the app to get started."
+   ]
+  ]
+ },
+ {
+  "slug": "clickd_connect",
+  "name": "ClickD Connect",
+  "tag": "For business owners",
+  "c1": [
+   96,
+   82,
+   232
+  ],
+  "c2": [
+   26,
+   20,
+   78
+  ],
+  "accent": [
+   168,
+   202,
+   255
+  ],
+  "beats": [
+   [
+    2.3,
+    5.6,
+    "Own a business?"
+   ],
+   [
+    6.0,
+    9.6,
+    "Reach more customers,\nreceive orders and\nmanage your business\nwith ease"
+   ],
+   [
+    10.4,
+    15.4,
+    "Open the App Store or Google Play Store, search for ClickD Connect and download the app to get started."
+   ]
+  ]
+ }
+]
